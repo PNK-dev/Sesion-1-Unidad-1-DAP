@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">myapplication</string>
+    <string name="num_sign">Ingrese un numero</string>
+    <string name="btn_name">Enviar</string>
+</resources>
